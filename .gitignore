@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment Files
+.env
+.env.*
+
+# Build Files
+dist/
+build/
+.vite/
+
+# IDE Files
+.vscode/
+
+# Logs
+*.log
